@@ -39,18 +39,27 @@ In Python (in this project), in Java, and in Networkx (we used this directory,
 which someone has already built to compare the results of our algorithms with the results of the library)
 
 - We have attached the tests to each of them which can be seen that below each graph diagram there is a data table of the runtimes of the algorithms.
- In addition, we also included a comprehensive comparative test of Python, Java and Networkx on the graphs.
 
 ## Comparative results:
+
+The tests were run on a systemwith the following specs:
+
+<img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138734389_4256069417743400_8178921197062199123_n.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=f8d-dbG2TnQAX_pzU89&_nc_ht=scontent.ftlv1-1.fna&oh=b54cc5a7ad8d371d04b667b8f04e4bf3&oe=6023E6E0" width="520" height="320">
+
+
+
+### Java
+<img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138398538_4256043114412697_196483155632851615_o.jpg?_nc_cat=106&ccb=2&_nc_sid=730e14&_nc_ohc=5Odt5lLN8W8AX9qchSP&_nc_ht=scontent.ftlv1-1.fna&oh=727fe83d825d3cb101c13a421bc4e62d&oe=60249738" width="700" height="400">
+
 
 
 ### Python:
 
- <img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t1.0-9/138187228_4252865394730469_1967892766406936052_o.jpg?_nc_cat=106&ccb=2&_nc_sid=730e14&_nc_ohc=9wwfPHYsHyAAX9m4mzc&_nc_ht=scontent.ftlv5-1.fna&oh=7d2365c26a1df9b9842fc509482e7d3a&oe=6024561B" width="650" height="350">
+ <img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t1.0-9/138187228_4252865394730469_1967892766406936052_o.jpg?_nc_cat=106&ccb=2&_nc_sid=730e14&_nc_ohc=9wwfPHYsHyAAX9m4mzc&_nc_ht=scontent.ftlv5-1.fna&oh=7d2365c26a1df9b9842fc509482e7d3a&oe=6024561B" width="700" height="400">
 
 ### Networkx:
 
-<img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t1.0-9/138064004_4252865398063802_2532825376174938053_o.jpg?_nc_cat=102&ccb=2&_nc_sid=730e14&_nc_ohc=OFvK8R_XqHkAX_0E6X5&_nc_ht=scontent.ftlv5-1.fna&oh=d7e8e65513d636759f3e5f4b8dffa8a5&oe=60239655" width="650" height="350">
+<img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t1.0-9/138064004_4252865398063802_2532825376174938053_o.jpg?_nc_cat=102&ccb=2&_nc_sid=730e14&_nc_ohc=OFvK8R_XqHkAX_0E6X5&_nc_ht=scontent.ftlv5-1.fna&oh=d7e8e65513d636759f3e5f4b8dffa8a5&oe=60239655" width="700" height="400">
 
 
 
