@@ -6,7 +6,7 @@ We created a system of building the graph, creating the node vertices and even i
  the first building the graph and the second building a game. 
 
 <img src="https://miro.medium.com/max/2160/1*lJ5SvUUDWHMTC9TsePIt1A.png
-" width="320" height="220"> <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131924659_4190532480963761_7792190410330152338_o.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=DtQ7dx9nZpwAX9OaGs8&_nc_ht=scontent.ftlv1-1.fna&oh=a9e6fcf41030493c5d7a1009d85de562&oe=6005C8A1" width="320" height="220"> <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131969681_4191772887506387_1955755622629268456_o.jpg?_nc_cat=101&ccb=2&_nc_sid=730e14&_nc_ohc=3KhtnolbOIoAX9Mh00F&_nc_ht=scontent.ftlv1-1.fna&oh=a23f2fb935d2f50f21ad4a905fcd3a5f&oe=6005829F" width="320" height="220">
+" width="280" height="150"> <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131924659_4190532480963761_7792190410330152338_o.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=DtQ7dx9nZpwAX9OaGs8&_nc_ht=scontent.ftlv1-1.fna&oh=a9e6fcf41030493c5d7a1009d85de562&oe=6005C8A1" width="280" height="150"> <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131969681_4191772887506387_1955755622629268456_o.jpg?_nc_cat=101&ccb=2&_nc_sid=730e14&_nc_ohc=3KhtnolbOIoAX9Mh00F&_nc_ht=scontent.ftlv1-1.fna&oh=a23f2fb935d2f50f21ad4a905fcd3a5f&oe=6005829F" width="280" height="150">
 
 
 The other three projects were written in the Java programming language, while this project was in the Python programming language.
