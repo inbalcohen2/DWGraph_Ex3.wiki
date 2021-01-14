@@ -61,5 +61,12 @@ The tests were run on a systemwith the following specs:
 
 <img src="https://scontent.ftlv5-1.fna.fbcdn.net/v/t1.0-9/138064004_4252865398063802_2532825376174938053_o.jpg?_nc_cat=102&ccb=2&_nc_sid=730e14&_nc_ohc=OFvK8R_XqHkAX_0E6X5&_nc_ht=scontent.ftlv5-1.fna&oh=d7e8e65513d636759f3e5f4b8dffa8a5&oe=60239655" width="700" height="400">
 
+## comparision of run times:
+
+<img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138936802_4258056437544698_3249527797592635263_o.jpg?_nc_cat=100&ccb=2&_nc_sid=730e14&_nc_ohc=jZQrM8QbzQ0AX9ZB_I9&_nc_ht=scontent.ftlv1-1.fna&oh=7067a0c313a93eabd7c4e0a5c415ecd4&oe=60271BED
+" width="800" height="500">
+
+<img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138605545_4258055574211451_6165853594396538461_o.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=B2bgZnj1fw0AX_yf6XY&_nc_ht=scontent.ftlv1-1.fna&oh=45eb7dc7bf36b9feed978d2548e505aa&oe=6026C438" width="700" height="150">
+
 
 
