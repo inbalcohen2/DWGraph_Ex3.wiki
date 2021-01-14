@@ -60,6 +60,8 @@ The tests were run on a systemwith the following specs:
 <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138936802_4258056437544698_3249527797592635263_o.jpg?_nc_cat=100&ccb=2&_nc_sid=730e14&_nc_ohc=jZQrM8QbzQ0AX9ZB_I9&_nc_ht=scontent.ftlv1-1.fna&oh=7067a0c313a93eabd7c4e0a5c415ecd4&oe=60271BED
 " width="800" height="500">
 
+## The data table of the graphs, with the algorithms on: Java, Python, Networkx
+
 <img src="https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/138647844_4258129474204061_3766983120890295925_o.jpg?_nc_cat=109&ccb=2&_nc_sid=730e14&_nc_ohc=UhZdo7X62a0AX_6f_6o&_nc_oc=AQmbd8lBOORAq7o5sQgriJ6toGTjFuDpMNc9QgmGMXG0pMGqKneYGCqDVc7r48w9_MCfK5v46VNRBFTBK9B_uZsg&_nc_ht=scontent.ftlv1-1.fna&oh=100cc8b3af031ab9dfec98cd34325f19&oe=60269644" width="800" height="250">
 
 
